@@ -69,11 +69,11 @@ export default function LandingPage() {
           gridVariant="bento-grid"
           products={[
             {
-              id: "1",              name: "Brand Identity System",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg",              imageAlt: "design project mockup case study"},
+              id: "1",              name: "Brand Identity System",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg?_wi=1",              imageAlt: "design project mockup case study"},
             {
-              id: "2",              name: "Digital Product Design",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg",              imageAlt: "branding creative portfolio design work"},
+              id: "2",              name: "Digital Product Design",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg?_wi=1",              imageAlt: "branding creative portfolio design work"},
             {
-              id: "3",              name: "Marketing Campaign",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg",              imageAlt: "web design digital interface project"},
+              id: "3",              name: "Marketing Campaign",              price: "View Project",              imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg?_wi=1",              imageAlt: "web design digital interface project"},
           ]}
         />
       </div>
@@ -93,36 +93,36 @@ export default function LandingPage() {
               title: "Brand Strategy",              description: "Develop compelling brand narratives and visual identities that resonate with your target audience.",              icon: Target,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg",                  imageAlt: "Brand strategy showcase"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg?_wi=2",                  imageAlt: "Brand strategy showcase"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg",                  imageAlt: "Brand identity example"},
+                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg?_wi=2",                  imageAlt: "Brand identity example"},
               ],
             },
             {
               title: "Digital Design",              description: "Create intuitive user experiences and visually stunning interfaces for web and mobile platforms.",              icon: Zap,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg",                  imageAlt: "Digital design work"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg?_wi=2",                  imageAlt: "Digital design work"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg",                  imageAlt: "UI/UX design example"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg?_wi=3",                  imageAlt: "UI/UX design example"},
               ],
             },
             {
               title: "Visual Communication",              description: "Transform complex ideas into clear, compelling visual narratives that tell your story effectively.",              icon: Palette,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg",                  imageAlt: "Visual design example"},
+                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg?_wi=3",                  imageAlt: "Visual design example"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg",                  imageAlt: "Communication design"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-analyzing-projects-his-laptop-computer-tablet_342744-943.jpg?_wi=3",                  imageAlt: "Communication design"},
               ],
             },
             {
               title: "Strategic Consulting",              description: "Partner with you to align creative solutions with business objectives and drive growth.",              icon: Lightbulb,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg",                  imageAlt: "Strategic consulting"},
+                  imageSrc: "http://img.b2bpic.net/free-photo/laptop-gadget-device-notebook-blank-space-concept_53876-16514.jpg?_wi=4",                  imageAlt: "Strategic consulting"},
                 {
-                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg",                  imageAlt: "Business strategy"},
+                  imageSrc: "http://img.b2bpic.net/free-vector/flat-design-creative-portfolio-templates_23-2149202869.jpg?_wi=4",                  imageAlt: "Business strategy"},
               ],
             },
           ]}
@@ -163,13 +163,13 @@ export default function LandingPage() {
           animationType="scale-rotate"
           testimonials={[
             {
-              id: "1",              name: "Sarah Johnson",              role: "Marketing Director",              testimonial: "Exceptional work that truly elevated our brand presence. The strategic insights combined with stunning visual execution transformed our market perception.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",              imageAlt: "portrait professional headshot person"},
+              id: "1",              name: "Sarah Johnson",              role: "Marketing Director",              testimonial: "Exceptional work that truly elevated our brand presence. The strategic insights combined with stunning visual execution transformed our market perception.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=1",              imageAlt: "portrait professional headshot person"},
             {
-              id: "2",              name: "Michael Chen",              role: "Founder & CEO",              testimonial: "Professional, collaborative, and results-driven. Delivered a comprehensive brand identity that resonated perfectly with our target audience.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",              imageAlt: "portrait professional headshot person"},
+              id: "2",              name: "Michael Chen",              role: "Founder & CEO",              testimonial: "Professional, collaborative, and results-driven. Delivered a comprehensive brand identity that resonated perfectly with our target audience.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=2",              imageAlt: "portrait professional headshot person"},
             {
               id: "3",              name: "Emily Rodriguez",              role: "Creative Lead",              testimonial: "Outstanding attention to detail and understanding of our vision. The final deliverables exceeded expectations and drove measurable engagement increases.",              imageSrc: "http://img.b2bpic.net/free-photo/happy-businessman-smiling-camera_1163-4660.jpg",              imageAlt: "portrait professional headshot person"},
             {
-              id: "4",              name: "David Kim",              role: "Product Manager",              testimonial: "Brought our complex product story to life with clarity and sophistication. A true partner in our success.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",              imageAlt: "portrait professional headshot person"},
+              id: "4",              name: "David Kim",              role: "Product Manager",              testimonial: "Brought our complex product story to life with clarity and sophistication. A true partner in our success.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=3",              imageAlt: "portrait professional headshot person"},
           ]}
         />
       </div>
